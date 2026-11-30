@@ -5,7 +5,7 @@ on:
     branches:
       - master
       - main
-      - redesign-preview
+      - preview
   workflow_dispatch:
 
 permissions:
